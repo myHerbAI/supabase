@@ -24,7 +24,7 @@
   },
   "peerDependencies": {
     "@supabase/supabase-js": "*",
-    "next": "*",
+    "next": "^15.5.18",
     "react": "*",
     "react-dom": "*"
   }
